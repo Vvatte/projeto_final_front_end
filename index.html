@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <title>Book Store</title>
+  </head>
+  <body>
+    <header>
+      <nav class="nav">
+        <h2 class="logo">Book Store</h2>
+        <a class="nav-link" href="#busca" aria-label="Buscar"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-search preview-icon"
+          >
+            <path d="m21 21-4.34-4.34" />
+            <circle cx="11" cy="11" r="8" />
+          </svg>
+        </a>
+        <a class="nav-link" href="#beneficios">Benefícios</a>
+        <a class="nav-link" href="#entrar">Entrar</a>
+        <a class="nav-link" href="#cadastro">Cadastrar</a>
+        <a class="nav-link" href="#carrinho" aria-label="Carrinho"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-shopping-cart preview-icon"
+          >
+            <path
+              d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"
+            />
+            <path
+              d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"
+            />
+            <circle cx="18" cy="20" r="2" />
+            <circle cx="8" cy="20" r="2" />
+          </svg>
+        </a>
+      </nav>
+
+      <section class="hero">
+        <h1 class="hero-titulo">A melhor livraria do país</h1>
+        <p class="hero-texto">
+          Abra um livro e atravesse a porta de outros mundos. Aqui, cada estante
+          guarda um reino por descobrir e cada página é um convite para sonhar.
+        </p>
+      </section>
+    </header>
+
+    <main>
+      <section id="beneficios" class="secao">
+        <h2 class="secao-titulo">Por que viajar com a gente?</h2>
+
+        <div class="beneficios">
+          <article class="beneficio">
+            <h3>Frete rápido</h3>
+            <p>
+              Sua próxima aventura chega mais depressa do que um dragão:
+              entregamos em todo o país com prazos curtos.
+            </p>
+          </article>
+
+          <article class="beneficio">
+            <h3>Variedade que não acaba</h3>
+            <p>
+              De clássicos eternos a lançamentos recém-saídos da gráfica, há uma
+              história para cada tipo de leitor.
+            </p>
+          </article>
+
+          <article class="beneficio">
+            <h3>Curadoria de quem ama ler</h3>
+            <p>
+              Nossas indicações são escolhidas por leitores apaixonados, para
+              você não perder tempo procurando.
+            </p>
+          </article>
+
+          <article class="beneficio">
+            <h3>Compra segura</h3>
+            <p>
+              Pagamento protegido e várias formas de pagar, para você só se
+              preocupar com o final da história.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="clientes" class="secao">
+        <h2 class="secao-titulo">Quem já confia em nós</h2>
+        <p id="clientes-status" class="clientes-status" role="status"></p>
+        <div id="membros-lista" class="beneficios"></div>
+        <div id="clientes-lista" class="beneficios"></div>
+        <button type="button" id="clientes-retry" class="botao-secundario" hidden>
+          Tentar novamente
+        </button>
+      </section>
+
+      <section id="cadastro" class="secao secao-escura">
+        <h2 class="secao-titulo">Pronto para começar sua jornada?</h2>
+        <p class="secao-texto">
+          Deixe seu nome e e-mail e receba novidades da nossa livraria.
+        </p>
+
+        <form id="form-cadastro" class="form" action="#" method="post">
+          <label class="form-label" for="nome">Nome</label>
+          <input
+            class="form-campo"
+            type="text"
+            id="nome"
+            name="nome"
+            placeholder="Seu nome"
+            autocomplete="name"
+            required
+          />
+
+          <label class="form-label" for="email">E-mail</label>
+          <input
+            class="form-campo"
+            type="email"
+            id="email"
+            name="email"
+            placeholder="seu@email.com"
+            autocomplete="email"
+            required
+          />
+
+          <button id="btn-enviar" class="botao-primario" type="submit">
+            Quero entrar no clube
+          </button>
+          <p id="form-status" class="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="rodape-conteudo">
+        <div class="rodape-bloco">
+          <h3>Book Store</h3>
+          <p>A porta de entrada para outros mundos.</p>
+        </div>
+
+        <div class="rodape-bloco">
+          <h3>Contato</h3>
+          <p>contato@bookstore.com</p>
+          <p>(51) 7462-5813</p>
+        </div>
+      </div>
+
+      <p class="rodape-copy">
+        © 2026 Book Store. Todos os direitos reservados.
+      </p>
+    </footer>
+
+    <script src="./js/membros.js"></script>
+    <script src="./js/formulario.js"></script>
+    <script src="./js/clientes.js"></script>
+  </body>
+</html>
